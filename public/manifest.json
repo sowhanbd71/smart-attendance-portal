@@ -1,0 +1,41 @@
+{
+  "id": "./",
+  "name": "Smart Attendance \u2014 Unified Campus Portal",
+  "short_name": "Smart Attendance",
+  "description": "Live AI Attendance, Faculty Routine, Leave/Disputes & Exam Seat Portal for Students, Teachers & Parents",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#060b18",
+  "theme_color": "#0b1120",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./logo.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Student Portal",
+      "short_name": "Student",
+      "url": "./?role=student"
+    },
+    {
+      "name": "Faculty Portal",
+      "short_name": "Faculty",
+      "url": "./?role=faculty"
+    },
+    {
+      "name": "Parent View",
+      "short_name": "Parent",
+      "url": "./?role=parent"
+    }
+  ]
+}
